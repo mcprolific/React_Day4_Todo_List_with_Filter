@@ -1,0 +1,66 @@
+body {
+  font-family: "Poppins", sans-serif;
+  background: linear-gradient(135deg, #84fab0, #8fd3f4);
+  margin: 0;
+  padding: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+.todo-container {
+  width: 400px;
+  margin: 40px auto;
+  padding: 20px;
+  background: #f7f7f7;
+  border-radius: 12px;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+  /* align-items: center; */
+}
+
+/* Heading */
+h2 {
+  font-size: 2rem;
+  color: red;
+  font-weight: 800;
+  margin-bottom: 20px;
+}
+
+.todo-input {
+  display: flex;
+  gap: 10px;
+}
+
+.todo-input input {
+  flex: 1;
+  padding: 8px;
+}
+
+.todo-list {
+  list-style: none;
+  padding: 0;
+}
+
+.todo-list li {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: #fff;
+  margin: 5px 0;
+  padding: 8px;
+  border-radius: 6px;
+}
+
+.todo-list li.completed {
+  text-decoration: line-through;
+  color: gray;
+}
+
+.todo-filter button {
+  margin: 5px;
+}
+
+.todo-summary {
+  margin-top: 15px;
+  text-align: center;
+}
